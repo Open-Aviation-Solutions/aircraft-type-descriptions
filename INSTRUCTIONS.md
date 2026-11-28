@@ -111,13 +111,15 @@ first batch (#6) learnt:
   owner's ruling on #11), so they agree with a `piston` row.
 - **Light/Medium means the category is left out**, and the row's notes say
   why: the designator's variants fall in more than one category.
-- **Turbine conversions have designators of their own** (`B47T`, `H12T`,
+- **Turbine versions have designators of their own** (`B47T`, `H12T`,
   `C06T`), so where the register lists turbine aircraft under a piston
-  designator, the row's notes point at the conversion's designator rather
-  than describe them.
-- **The register is cited only where every aircraft under the designator
-  agrees** with the row's number and kind of engines; where even one differs,
-  the row does not cite it, and its notes say so.
+  designator, the row's notes point at that designator rather than describe
+  them.
+- **The register is cited for engines only where every aircraft under the
+  designator agrees** with the row's number and kind of engines; where even
+  one differs, the row's notes say so. A row that still uses the register's
+  text cites it, with a `source-notes` entry saying it is not cited for
+  engines (see the third batch, below).
 - **EASA data sheets are paraphrased, never quoted**: they are marked "All
   rights reserved".
 
@@ -136,25 +138,39 @@ What the second batch (#9, pull request #12) added:
   airworthiness requirements of JAR-22, the code for sailplanes and powered
   sailplanes, confirm it is a glider (the owner's ruling on #12, for `DIMO`).
 
-What the third batch (#9, pull request #16) added, from the owner's rulings
-on #9 (28 November 2026) and its review:
+What the third batch (#9, pull request #16) added. The first three and the
+fourth are the owner's rulings on #9 (28 November 2026); the last two are
+lessons from the review of #16:
 
-- **A sustainer glider is a powered glider.** A glider whose engine cannot
-  launch it (the Ventus T models) is a glider with its engine counted, as a
-  self-launching one is; the register gives the airframe of either.
-- **More bases confirm a glider, as JAR-22 does.** A data sheet's 'Powered
-  Sailplane' or motor-glider category, an LFSM basis (or LBA-note 10.05), or
-  a CS-22 basis confirms a glider, as JAR-22 did for `DIMO`.
+- **A sustainer glider is a powered glider** (the owner's ruling on #9, 28
+  November). A glider whose engine cannot launch it (the Ventus T models) is
+  a glider with its engine counted, as a self-launching one is; the register
+  gives the airframe of either.
+- **More bases confirm a glider, as JAR-22 does** (the owner's ruling on #9,
+  28 November). A data sheet's powered-sailplane or motor-glider category, an
+  LFSM basis (or LBA-note 10.05), or a CS-22 basis confirms a glider, as
+  JAR-22 did for `DIMO`.
 - **A register that files a designator's aircraft under more than one
-  airframe does not make the candidate unsourceable.** The row takes the
-  order's class, and its notes name the aircraft that differ (`EUPA`, 18
-  aeroplanes and one motor glider), as `M18` does for engines.
+  airframe does not make the candidate unsourceable** (the owner's ruling on
+  #9, 28 November). The row takes the order's class, and its notes name the
+  aircraft that differ (`EUPA`, 18 aeroplanes and one motor glider), as `M18`
+  does for engines.
+- **A row that uses the register's text cites the register** (the owner's
+  ruling on #9, 28 November), so its CC BY 4.0 notice travels with it, even
+  where the register is not cited for engines because its designators
+  disagree. Text means anything taken from it as it stands: an airframe or
+  model entry (`EUPA`'s "Europa Motorglider") or an engine maker's name. The
+  row lists the register in `sources`, not in `checked-against`, and a
+  `source-notes` entry says it is cited for its text, not for engines; the
+  register source's note says which values are named as the register gives
+  them.
 - **A `models` summary never names a model the order does not list**: group
   the order's manufacturer-and-model pairs only where every maker in the group
-  has every model named.
+  has every model named (a lesson from the review of #16).
 - **Name an engine's maker as the register gives it** (`Garrett Turbine Engine
   Co`, not Honeywell), and do not call the aircraft that differ
-  "conversions": the register does not say so.
+  "conversions" or the like: the register does not say so. Say "aircraft the
+  row does not describe" (a lesson from the review of #16).
 
 ## Conventions
 

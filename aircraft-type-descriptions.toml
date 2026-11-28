@@ -67,13 +67,15 @@ revision = "acrftreg.csv of 25 Oct 2026"
 url = "https://www.casa.gov.au/aircraft/aircraft-registration/data-files-registered-aircraft"
 notes = """
 Civil Aviation Safety Authority, licensed under CC BY 4.0 \
-(https://creativecommons.org/licenses/by/4.0/). Changed: nothing is \
-copied; the row uses counts derived from the file, and names it only where \
-every aircraft registered under the designator has the row's number and \
-kind of engines. For a powered glider (self-launching or with a sustainer) \
-it also gives the airframe ("Glider" or "Motor-Glider"), which FAA Order \
-JO 7360.1 does not. CASA replaces the file, so this one cannot be fetched \
-again.
+(https://creativecommons.org/licenses/by/4.0/). Changed: nothing is copied; \
+the row uses counts derived from the file, and cites it for engines only \
+where every aircraft registered under the designator has the row's number and \
+kind of engines. Values taken from it as it stands, such as airframe and \
+model entries and engine makers, are named as the register gives them, and a \
+row that uses them cites it, with a note where it is not cited for engines. \
+For a powered glider (self-launching or with a sustainer) it also gives the \
+airframe ("Glider" or "Motor-Glider"), which FAA Order JO 7360.1 does not. \
+CASA replaces the file, so this one cannot be fetched again.
 """
 
 [sources.easa-A005]
@@ -481,14 +483,21 @@ airframe = "landplane"
 engines = 1
 engine-type = "piston"
 wake-turbulence-category = "light"
-sources = ["faa-jo-7360-1k"]
+sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 notes = """
-Not cited to CASA's register, which lists 5 of its 21 aircraft under AT3P, \
-all AT-301s, with a Garrett Turbine Engine Co TPE331 turboprop: aircraft \
-the row does not describe. JO 7360.1K's turbine Air Tractor designator of \
-this size, AT3T, lists the AT-302, AT-400 and AT-402, not a turbine \
-AT-301, so which designator those aircraft should have is not settled \
-here.
+Not cited to CASA's register for its engines, which lists 5 of its 21 \
+aircraft under AT3P, all AT-301s, with a Garrett Turbine Engine Co TPE331 \
+turboprop: aircraft the row does not describe. JO 7360.1K's turbine Air \
+Tractor designator of this size, AT3T, lists the AT-302, AT-400 and AT-402, \
+not a turbine AT-301, so which designator those aircraft should have is not \
+settled here.
+"""
+
+[designators.AT3P.source-notes]
+casa-aircraft-register = """
+Cited for its text only, not for the row's engines, on which the aircraft \
+registered under this designator disagree: the engine maker and models are named as the register gives \
+them.
 """
 
 [designators.AT3T]
@@ -555,13 +564,20 @@ airframe = "helicopter"
 engines = 2
 engine-type = "turboprop"
 wake-turbulence-category = "light"
-sources = ["faa-jo-7360-1k"]
+sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 notes = """
-Not cited to CASA's register, which lists 2 of its 18 aircraft under B212 \
-with one Honeywell International Inc. T5317A or T5317B turboshaft: \
-single-engine aircraft the row does not describe. JO 7360.1K files a \
-single-engine 212, Eagle Copters' 212S Eagle Single, under UH1 (one \
+Not cited to CASA's register for its engines, which lists 2 of its 18 \
+aircraft under B212 with one Honeywell International Inc. T5317A or T5317B \
+turboshaft: single-engine aircraft the row does not describe. JO 7360.1K \
+files a single-engine 212, Eagle Copters' 212S Eagle Single, under UH1 (one \
 turbine).
+"""
+
+[designators.B212.source-notes]
+casa-aircraft-register = """
+Cited for its text only, not for the row's engines, on which the aircraft \
+registered under this designator disagree: the engine maker and models are named as the register gives \
+them.
 """
 
 [designators.B350]
@@ -616,7 +632,7 @@ wake-turbulence-category = "light"
 sources = ["faa-jo-7360-1k"]
 notes = """
 Not cited to CASA's register, which lists 8 of its 73 aircraft under B47G \
-with an Allison 250 turboshaft. Those are turbine conversions the row does \
+with an Allison 250 turboshaft. Those are turbine aircraft the row does \
 not describe: JO 7360.1K gives the Soloy turbine Bell 47 a designator of its \
 own, B47T (one turboshaft), not yet in this table.
 """
@@ -850,7 +866,7 @@ wake-turbulence-category = "light"
 sources = ["faa-jo-7360-1k"]
 notes = """
 Not cited to CASA's register, which lists one of its 236 aircraft under \
-C210, a 210N, with a Walter-Motorlet 601D turboprop: a conversion the row \
+C210, a 210N, with a Walter-Motorlet 601D turboprop: an aircraft the row \
 does not describe. JO 7360.1K's turbine 210 designator, C10T, lists the \
 turbine P210 (Advanced Aircraft's and Cessna's), not the 210N, so which \
 designator that aircraft should have is not settled here.
@@ -1098,13 +1114,19 @@ airframe = "landplane"
 engines = 1
 engine-type = "piston"
 wake-turbulence-category = "light"
-sources = ["faa-jo-7360-1k"]
+sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 notes = """
-Not cited to CASA's register, which lists one of its 22 aircraft under \
-DHC2, a DHC-2/A1, with a Garrett Turbine Engine Co TPE331 turboprop: an \
-aircraft the row does not describe. JO 7360.1K's turbine Beaver \
-designator, DH2T, lists de Havilland Canada's DHC-2 Mk3 Turbo Beaver only, \
-so which designator that aircraft should have is not settled here.
+Not cited to CASA's register for its engines, which lists one of its 22 \
+aircraft under DHC2, a DHC-2/A1, with a Garrett Turbine Engine Co TPE331 \
+turboprop: an aircraft the row does not describe. JO 7360.1K's turbine Beaver \
+designator, DH2T, lists de Havilland Canada's DHC-2 Mk3 Turbo Beaver only, so \
+which designator that aircraft should have is not settled here.
+"""
+
+[designators.DHC2.source-notes]
+casa-aircraft-register = """
+Cited for its text only, not for the row's engines, on which the aircraft \
+registered under this designator disagree: the engine maker is named as the register gives it.
 """
 
 [designators.DIMO]
@@ -1166,10 +1188,10 @@ TCDS EASA.A.362 covers the EA 300, EA 300/S, EA 300/L, EA 300/SC, EA \
 330LT, 330LX and 330SX): each a single-engine monoplane with one \
 reciprocating engine (a Lycoming AEIO-540 or AEIO-580) and a fixed \
 tail-wheel gear, with a maximum mass of 870 kg to 950 kg, so light. The \
-same sheet covers the EA 300/200, sold as the Extra 200, which JO 7360.1K \
-gives a designator of its own (E200); one of CASA's register's aircraft \
-under E300 is an EA-300/200, which the order files under E200. The sheet \
-does not cover the EA-350.
+same sheet covers the EA 300/200, which its sales designation, the Extra \
+200, ties to the aircraft JO 7360.1K gives a designator of its own (E200); \
+one of CASA's register's aircraft under E300 is an EA-300/200, which the \
+order files under E200. The sheet does not cover the EA-350.
 """
 
 [designators.EC20]
@@ -1279,14 +1301,20 @@ airframe = "landplane"
 engines = 1
 engine-type = "piston"
 wake-turbulence-category = "light"
-sources = ["faa-jo-7360-1k"]
+sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 notes = """
-Not cited to CASA's register, which lists 3 of its 18 aircraft under FU24 \
-with a turboprop (two FU-24 Stallions with a Garrett Turbine Engine Co \
-TPE331, one FU-24-950 with a Pratt & Whitney Canada PT6A): aircraft the \
-row does not describe. JO 7360.1K lists no turbine FU-24 under any \
-designator, so which designator those aircraft should have is not settled \
+Not cited to CASA's register for its engines, which lists 3 of its 18 \
+aircraft under FU24 with a turboprop (two FU-24 Stallions with a Garrett \
+Turbine Engine Co TPE331, one FU-24-950 with a Pratt & Whitney Canada PT6A): \
+aircraft the row does not describe. JO 7360.1K lists no turbine FU-24 under \
+any designator, so which designator those aircraft should have is not settled \
 here.
+"""
+
+[designators.FU24.source-notes]
+casa-aircraft-register = """
+Cited for its text only, not for the row's engines, on which the aircraft \
+registered under this designator disagree: the engine makers are named as the register gives them.
 """
 
 [designators.G109]
@@ -1325,15 +1353,22 @@ airframe = "landplane"
 engines = 1
 engine-type = "piston"
 wake-turbulence-category = "light"
-sources = ["faa-jo-7360-1k"]
+sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 notes = """
-Not cited to CASA's register, which lists 4 of its 23 aircraft under G164 \
-with a turboprop (a Walter-Motorlet NC M601D, a Pratt & Whitney Canada \
-PT6A, and two TPE331s, one entered under Garrett Turbine Engine Co and one \
-under Honeywell International Inc.). Those are turbine aircraft the row \
-does not describe: JO 7360.1K gives the turbine Ag-Cats (Turbo Ag-Cat, \
-Ag-Cat Turbine, Turbo Cat, Super Turbine) a designator of their own, G64T \
-(one turbine), not yet in this table.
+Not cited to CASA's register for its engines, which lists 4 of its 23 \
+aircraft under G164 with a turboprop (a Walter-Motorlet NC M601D, a Pratt & \
+Whitney Canada PT6A, and two TPE331s, one entered under Garrett Turbine \
+Engine Co and one under Honeywell International Inc.). Those are turbine \
+aircraft the row does not describe: JO 7360.1K gives the turbine Ag-Cats \
+(Turbo Ag-Cat, Ag-Cat Turbine, Turbo Cat, Super Turbine) a designator of \
+their own, G64T (one turbine), not yet in this table.
+"""
+
+[designators.G164.source-notes]
+casa-aircraft-register = """
+Cited for its text only, not for the row's engines, on which the aircraft \
+registered under this designator disagree: the engine makers and models are named as the register gives \
+them.
 """
 
 [designators.G2CA]
@@ -1411,7 +1446,7 @@ wake-turbulence-category = "light"
 sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 
 [designators.H500]
-models = "Hughes 369, 500, 500 Defender and 530F (also the military OH-6 Cayuse, AH-6 and MH-6); McDonnell Douglas, MD Helicopters and Boeing MD-500 (Defender and Nightfox), MD-530F Lifter and MD-530MG (Defender and Nightfox); McDonnell Douglas AH-6G and MH-6H; MD Helicopters AH-6I; Kawasaki 369, 500 and OH-6; Korean Air 369, 500, 500 Defender and 520MK Black Tiger; Agusta and BredaNardi NH-500; RACA 500"
+models = "Hughes 369, 500, 500 Defender and 530F (also the military OH-6 Cayuse, and Hughes AH-6C, AH-6G, MH-6B, MH-6C, MH-6E and MH-6H); McDonnell Douglas, MD Helicopters and Boeing MD-500 (Defender and Nightfox), MD-530F Lifter and MD-530MG (Defender and Nightfox); McDonnell Douglas AH-6G and MH-6H; MD Helicopters AH-6I; Kawasaki 369, 500 and OH-6; Korean Air 369, 500, 500 Defender and 520MK Black Tiger; Agusta and BredaNardi NH-500; RACA 500"
 airframe = "helicopter"
 engines = 1
 engine-type = "turboprop"
@@ -1456,13 +1491,20 @@ airframe = "landplane"
 engines = 1
 engine-type = "piston"
 wake-turbulence-category = "light"
-sources = ["faa-jo-7360-1k"]
+sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 notes = """
-Not cited to CASA's register, which lists one of its 22 aircraft under \
-LGEZ, a Long-EZ entered as an "EZ Jet", with two TJ100 turbojets: an \
-aircraft the row does not describe. JO 7360.1K lists no jet Long-EZ under \
-any designator, so which designator that aircraft should have is not \
-settled here.
+Not cited to CASA's register for its engines, which lists one of its 22 \
+aircraft under LGEZ, a Long-EZ entered as an "EZ Jet", with two TJ100 \
+turbojets: an aircraft the row does not describe. JO 7360.1K lists no jet \
+Long-EZ under any designator, so which designator that aircraft should have \
+is not settled here.
+"""
+
+[designators.LGEZ.source-notes]
+casa-aircraft-register = """
+Cited for its text only, not for the row's engines, on which the aircraft \
+registered under this designator disagree: the model entry and the engine are named as the register gives \
+them.
 """
 
 [designators.LJ35]
@@ -1487,14 +1529,22 @@ airframe = "landplane"
 engines = 1
 engine-type = "piston"
 wake-turbulence-category = "light"
-sources = ["faa-jo-7360-1k"]
+sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 notes = """
-The piston Lancair IV only. Not cited to CASA's register, which lists 5 of \
-its 21 aircraft under LNC4, all Lancair IV-Ps, with a turboprop (an M601D, \
-entered under Walter-Motorlet NC or Turbine Power Technologies, Inc., or a \
-Pratt & Whitney Canada PT6A). Those are turbine aircraft the row does not \
-describe: JO 7360.1K gives the Lancair PropJet 4 and RDD's turboprop LX-7 \
-a designator of their own, LNP4 (one turbine), not yet in this table.
+The piston Lancair IV only. Not cited to CASA's register for its engines, \
+which lists 5 of its 21 aircraft under LNC4, entered as Lancair IV-P (3), IVP \
+(1) and IVPT (1), with a turboprop (an M601D, entered under Walter-Motorlet \
+NC or Turbine Power Technologies, Inc., or a Pratt & Whitney Canada PT6A). \
+Those are turbine aircraft the row does not describe: JO 7360.1K gives the \
+Lancair PropJet 4 and RDD's turboprop LX-7 a designator of their own, LNP4 \
+(one turbine), not yet in this table.
+"""
+
+[designators.LNC4.source-notes]
+casa-aircraft-register = """
+Cited for its text only, not for the row's engines, on which the aircraft \
+registered under this designator disagree: the model entries and the engine makers are named as the \
+register gives them.
 """
 
 [designators.LS4]
@@ -1527,7 +1577,7 @@ wake-turbulence-category = "light"
 sources = ["faa-jo-7360-1k"]
 notes = """
 Not cited to CASA's register, which lists 8 of its 29 aircraft under M18 \
-with a turboprop. Those are turbine conversions the row does not describe: \
+with a turboprop. Those are turbine aircraft the row does not describe: \
 JO 7360.1K gives the Turbine Dromader (PZL-Mielec's, and Melex's T-45) a \
 designator of its own, M18T (one turbine), not yet in this table.
 """
@@ -1800,13 +1850,20 @@ airframe = "landplane"
 engines = 1
 engine-type = "piston"
 wake-turbulence-category = "light"
-sources = ["faa-jo-7360-1k"]
+sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 notes = """
-The piston PA-46 only. Not cited to CASA's register, which lists one of its \
-18 aircraft under PA46, a PA-46-350P, with a Pratt & Whitney Canada PT6A-35 \
-turboprop: an aircraft the row does not describe. JO 7360.1K gives the \
-turboprop PA-46s, among them JetPROP's DLX, a designator of \
-their own, P46T (one turbine), not yet in this table.
+The piston PA-46 only. Not cited to CASA's register for its engines, which \
+lists one of its 18 aircraft under PA46, a PA-46-350P, with a Pratt & Whitney \
+Canada PT6A-35 turboprop: an aircraft the row does not describe. JO 7360.1K \
+gives the turboprop PA-46s, among them JetPROP's DLX, a designator of their \
+own, P46T (one turbine), not yet in this table.
+"""
+
+[designators.PA46.source-notes]
+casa-aircraft-register = """
+Cited for its text only, not for the row's engines, on which the aircraft \
+registered under this designator disagree: the model entry and the engine are named as the register gives \
+them.
 """
 
 [designators.PC12]
@@ -2096,13 +2153,20 @@ airframe = "landplane"
 engines = 1
 engine-type = "piston"
 wake-turbulence-category = "light"
-sources = ["faa-jo-7360-1k"]
+sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 notes = """
-Not cited to CASA's register, which lists one of its 15 aircraft under \
-T206, a T206H, with a Rolls Royce Corporation M250 turboprop. That is a \
-turbine aircraft the row does not describe: JO 7360.1K gives the turbine \
-206 (Cessna's, and Soloy's Turbine 206) a designator of its own, C06T (one \
-turbine), not yet in this table.
+Not cited to CASA's register for its engines, which lists one of its 15 \
+aircraft under T206, a T206H, with a Rolls Royce Corporation M250 turboprop. \
+That is a turbine aircraft the row does not describe: JO 7360.1K gives the \
+turbine 206 (Cessna's, and Soloy's Turbine 206) a designator of its own, C06T \
+(one turbine), not yet in this table.
+"""
+
+[designators.T206.source-notes]
+casa-aircraft-register = """
+Cited for its text only, not for the row's engines, on which the aircraft \
+registered under this designator disagree: the model entry and the engine maker are named as the register \
+gives them.
 """
 
 [designators.T210]
@@ -2225,6 +2289,7 @@ replaced-by = ["P28A", "P28B", "P28R", "P28S", "P28T", "P28U"]
 notes = """
 Retired around 1998 and split by model: P28A (fixed gear, fixed-pitch \
 propeller: Cherokee, Warrior, Archer), P28B (fixed gear, variable-pitch \
-propeller), P28R (Arrow, retractable gear), P28S (Turbo Arrow 3), P28T \
-(Arrow 4) and P28U (Turbo Arrow 4). Use the one for the aircraft's model.
+propeller), P28R (PA-28R-180, -200 and -201 Arrow, and the EMB-711B and -711C \
+Corisco), P28S (Turbo Arrow 3), P28T (Arrow 4) and P28U (Turbo Arrow 4). Use \
+the one for the aircraft's model.
 """

@@ -82,7 +82,10 @@ fn the_citation_is_each_source_with_its_revision_and_notes() {
 #[test]
 fn a_designator_not_to_be_used_says_what_replaces_it() {
     let pa28 = DesignatorTable::packaged().not_to_be_used("PA28").unwrap();
-    assert_eq!(pa28.replaced_by, ["P28A", "P28B", "P28R", "P28T", "P28U"]);
+    assert_eq!(
+        pa28.replaced_by,
+        ["P28A", "P28B", "P28R", "P28S", "P28T", "P28U"]
+    );
     assert!(DesignatorTable::packaged().not_to_be_used("P28A").is_none());
 }
 

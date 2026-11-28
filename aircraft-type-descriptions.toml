@@ -67,12 +67,13 @@ revision = "acrftreg.csv of 25 Oct 2026"
 url = "https://www.casa.gov.au/aircraft/aircraft-registration/data-files-registered-aircraft"
 notes = """
 Civil Aviation Safety Authority, licensed under CC BY 4.0 \
-(https://creativecommons.org/licenses/by/4.0/). Changed: nothing is copied; \
-the row uses counts derived from the file, and names it only where every \
-aircraft registered under the designator has the row's number and kind of \
-engines. For a self-launching glider it also gives the airframe ("Glider" or \
-"Motor-Glider"), which FAA Order JO 7360.1 does not. CASA replaces the file, \
-so this one cannot be fetched again.
+(https://creativecommons.org/licenses/by/4.0/). Changed: nothing is \
+copied; the row uses counts derived from the file, and names it only where \
+every aircraft registered under the designator has the row's number and \
+kind of engines. For a powered glider (self-launching or with a sustainer) \
+it also gives the airframe ("Glider" or "Motor-Glider"), which FAA Order \
+JO 7360.1 does not. CASA replaces the file, so this one cannot be fetched \
+again.
 """
 
 [sources.easa-A005]
@@ -327,7 +328,7 @@ Its list of generic designators gives GLID for both "Glider" and \
 # record per aircraft.
 
 [designators.A109]
-models = "Agusta, AgustaWestland, Finmeccanica and Leonardo A109 and AW109 (Power, Grand, GrandNew, Nexus and Trekker; also the Hkp15, ESC-2 and MH-68 Stingray); Denel and SABCA A109; Jiangxi Changhe-Agusta CA-109 Power"
+models = "Agusta A109 (Grand, Nexus and Power) and AW109 (Da Vinci, Grand, GrandNew, Nexus, Power and Trekker), also the Hkp15, ESC-2 and MH-68 Stingray; AgustaWestland AW109 (Grand, GrandNew and Power); Finmeccanica AW109 GrandNew and Power; Leonardo AW109 GrandNew and Trekker; Denel and SABCA A109; Jiangxi Changhe-Agusta CA-109 Power"
 airframe = "helicopter"
 engines = 2
 engine-type = "turboprop"
@@ -343,8 +344,8 @@ does not call them turboshafts in so many words), and a maximum mass of \
 2,450 kg to 3,175 kg, so light. It gives Power, Grand, Trekker, GrandNew and \
 Nexus as marketing designations of models it covers. The same sheet covers \
 the single-engine A119 and AW119MKII, which have a designator of their own \
-(A119). The Hkp15, ESC-2 and MH-68, and the A109s of Denel, SABCA \
-and Jiangxi Changhe-Agusta, are the order's alone.
+(A119). The Da Vinci name, the Hkp15, ESC-2 and MH-68, and the A109s of \
+Denel, SABCA and Jiangxi Changhe-Agusta, are the order's alone.
 """
 
 [designators.A139]
@@ -368,7 +369,7 @@ the order's alone.
 """
 
 [designators.AA1]
-models = "American and Grumman American AA-1 Yankee, Trainer and Tr2; Grumman American and Gulfstream American AA-1 T-Cat and Lynx"
+models = "American AA-1 Yankee, Trainer and Tr2; Grumman American AA-1 Trainer, Tr2, T-Cat and Lynx; Gulfstream American AA-1 T-Cat and Lynx"
 airframe = "landplane"
 engines = 1
 engine-type = "piston"
@@ -483,10 +484,11 @@ wake-turbulence-category = "light"
 sources = ["faa-jo-7360-1k"]
 notes = """
 Not cited to CASA's register, which lists 5 of its 21 aircraft under AT3P, \
-all AT-301s, with a Honeywell (Garrett) TPE331 turboprop: conversions the \
-row does not describe. JO 7360.1K's turbine Air Tractor designator of this \
-size, AT3T, lists the AT-302, AT-400 and AT-402, not a turbine AT-301, so \
-which designator those aircraft should have is not settled here.
+all AT-301s, with a Garrett Turbine Engine Co TPE331 turboprop: aircraft \
+the row does not describe. JO 7360.1K's turbine Air Tractor designator of \
+this size, AT3T, lists the AT-302, AT-400 and AT-402, not a turbine \
+AT-301, so which designator those aircraft should have is not settled \
+here.
 """
 
 [designators.AT3T]
@@ -540,7 +542,7 @@ them.
 """
 
 [designators.B190]
-models = "Beech and Raytheon 1900 (also the military C-12J)"
+models = "Beech 1900 (also the military C-12J); Raytheon 1900"
 airframe = "landplane"
 engines = 2
 engine-type = "turboprop"
@@ -556,9 +558,10 @@ wake-turbulence-category = "light"
 sources = ["faa-jo-7360-1k"]
 notes = """
 Not cited to CASA's register, which lists 2 of its 18 aircraft under B212 \
-with one Lycoming T53-17 turboshaft: single-engine conversions the row does \
-not describe. JO 7360.1K files a single-engine 212, Eagle Copters' 212S \
-Eagle Single, under UH1 (one turbine).
+with one Honeywell International Inc. T5317A or T5317B turboshaft: \
+single-engine aircraft the row does not describe. JO 7360.1K files a \
+single-engine 212, Eagle Copters' 212S Eagle Single, under UH1 (one \
+turbine).
 """
 
 [designators.B350]
@@ -713,7 +716,7 @@ manufacturer lineage: the Scout has a designator of its own.
 """
 
 [designators.BN2P]
-models = "Britten-Norman and Pilatus Britten-Norman BN-2, BN-2A and BN-2B Islander and Defender (also the BN-2A Maritime Defender), built also by Avions Fairey, IRMA, Bucuresti, Romaero and PADC"
+models = "Britten-Norman BN-2, BN-2A and BN-2B Islander, BN-2A and BN-2B Defender, and BN-2A Maritime Defender; Avions Fairey BN-2A Islander, Defender and Maritime Defender, and BN-2B Islander; Pilatus Britten-Norman, IRMA and PADC BN-2A and BN-2B Islander; Bucuresti and Romaero BN-2B Islander"
 airframe = "landplane"
 engines = 2
 engine-type = "piston"
@@ -1066,7 +1069,7 @@ names Twin Star, Guardian or Twin Turbo, which are the order's.
 """
 
 [designators.DH60]
-models = "de Havilland and de Havilland Australia DH-60 Moth (also the Moth Major)"
+models = "de Havilland DH-60 Moth and Moth Major; de Havilland Australia DH-60 Moth"
 airframe = "landplane"
 engines = 1
 engine-type = "piston"
@@ -1098,10 +1101,10 @@ wake-turbulence-category = "light"
 sources = ["faa-jo-7360-1k"]
 notes = """
 Not cited to CASA's register, which lists one of its 22 aircraft under \
-DHC2, a DHC-2/A1, with a Honeywell (Garrett) TPE331 turboprop: a conversion \
-the row does not describe. JO 7360.1K's turbine Beaver designator, DH2T, \
-lists de Havilland Canada's DHC-2 Mk3 Turbo Beaver only, so which \
-designator that aircraft should have is not settled here.
+DHC2, a DHC-2/A1, with a Garrett Turbine Engine Co TPE331 turboprop: an \
+aircraft the row does not describe. JO 7360.1K's turbine Beaver \
+designator, DH2T, lists de Havilland Canada's DHC-2 Mk3 Turbo Beaver only, \
+so which designator that aircraft should have is not settled here.
 """
 
 [designators.DIMO]
@@ -1164,11 +1167,13 @@ TCDS EASA.A.362 covers the EA 300, EA 300/S, EA 300/L, EA 300/SC, EA \
 reciprocating engine (a Lycoming AEIO-540 or AEIO-580) and a fixed \
 tail-wheel gear, with a maximum mass of 870 kg to 950 kg, so light. The \
 same sheet covers the EA 300/200, sold as the Extra 200, which JO 7360.1K \
-gives a designator of its own (E200). It does not cover the EA-350.
+gives a designator of its own (E200); one of CASA's register's aircraft \
+under E300 is an EA-300/200, which the order files under E200. The sheet \
+does not cover the EA-350.
 """
 
 [designators.EC20]
-models = "Eurocopter and Airbus Helicopters EC120 Colibri (H120, EC120 Stylence); Harbin HC-120"
+models = "Eurocopter EC120 Colibri and EC120 Stylence; Airbus Helicopters EC120 Colibri and H120 Colibri; Harbin HC-120"
 airframe = "helicopter"
 engines = 1
 engine-type = "turboprop"
@@ -1178,8 +1183,9 @@ checked-against = ["easa-R508"]
 notes = """
 TCDS EASA.R.508 describes the EC 120 B as a helicopter with a single gas \
 turbine engine (a Safran Arrius 2F) and a maximum mass of 1,715 kg, so \
-light, and gives H120 as its marketing designation. The Colibri and \
-Stylence names and Harbin's HC-120 are the order's alone.
+light. It gives H120 as a marketing designation of the EC 120 B, and \
+Colibri as a commercial one. The Stylence name and Harbin's HC-120 are the \
+order's alone.
 """
 
 [designators.EC30]
@@ -1216,7 +1222,7 @@ Bluecopter, which is the order's.
 """
 
 [designators.EC45]
-models = "Eurocopter-Kawasaki and Airbus Helicopters-Kawasaki BK-117C-2 and BK-117D (EC145, H145, EC145 Stylence, H145 Jupiter, UH-145; also the military EC645 and UH-72 Lakota)"
+models = "Airbus Helicopters-Kawasaki BK-117C-2, BK-117D and BK-117D Jupiter, EC145, H145 and H145 Jupiter (also the military EC645 and UH-72 Lakota); Eurocopter-Kawasaki BK-117C-2, EC145, EC145 Stylence, UH-145 and H-72 Lakota (also the military UH-72 Lakota)"
 airframe = "helicopter"
 engines = 2
 engine-type = "turboprop"
@@ -1241,6 +1247,20 @@ engine-type = "piston"
 wake-turbulence-category = "light"
 sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 
+[designators.EUPA]
+models = "Europa Europa"
+airframe = "landplane"
+engines = 1
+engine-type = "piston"
+wake-turbulence-category = "light"
+sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
+notes = """
+The airframe is the order's fixed-wing class. CASA's register files 18 of \
+its 19 aircraft under EUPA as a "Power Driven Aeroplane" and one, a \
+"Europa Motorglider", as a "Motor-Glider", which the row does not describe. \
+All 19 have one piston engine, as the row has.
+"""
+
 [designators.EXEC]
 models = "RotorWay Exec (also Huzhou Taixiang's)"
 airframe = "helicopter"
@@ -1253,16 +1273,8 @@ The piston Exec only: JO 7360.1K gives RotorWay's turbine JetExec a \
 designator of its own, EXEJ.
 """
 
-[designators.FOX]
-models = "Denney, Kitfox and SkyStar Kitfox; Skyfox CA-25 Gazelle and Impala; PACI Skyfox"
-airframe = "landplane"
-engines = 1
-engine-type = "piston"
-wake-turbulence-category = "light"
-sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
-
 [designators.FU24]
-models = "Fletcher FU-24 (built and rebuilt also by Sargent-Fletcher, Air Parts, Cable-Price, James, New Zealand and Pacific Aerospace); Flair FU-24"
+models = "Fletcher, Sargent-Fletcher and Flair FU-24; Air Parts, Cable-Price, James, New Zealand and Pacific Aerospace Fletcher FU-24"
 airframe = "landplane"
 engines = 1
 engine-type = "piston"
@@ -1270,14 +1282,15 @@ wake-turbulence-category = "light"
 sources = ["faa-jo-7360-1k"]
 notes = """
 Not cited to CASA's register, which lists 3 of its 18 aircraft under FU24 \
-with a turboprop (two FU-24 Stallions with a Honeywell TPE331, one FU-24-950 \
-with a Pratt & Whitney Canada PT6A): conversions the row does not describe. \
-JO 7360.1K lists no turbine FU-24 under any designator, so which designator \
-those aircraft should have is not settled here.
+with a turboprop (two FU-24 Stallions with a Garrett Turbine Engine Co \
+TPE331, one FU-24-950 with a Pratt & Whitney Canada PT6A): aircraft the \
+row does not describe. JO 7360.1K lists no turbine FU-24 under any \
+designator, so which designator those aircraft should have is not settled \
+here.
 """
 
 [designators.G109]
-models = "Grob G-109, G-109B, G-109 Ranger and G-109 Vigilant"
+models = "Grob G-109, G-109 Ranger and G-109 Vigilant"
 airframe = "glider"
 engines = 1
 engine-type = "piston"
@@ -1286,16 +1299,16 @@ sources = ["casa-aircraft-register", "easa-A249", "faa-jo-7360-1k"]
 checked-against = ["easa-A249"]
 notes = """
 A self-launching glider (a motor glider). The airframe is not the order's: \
-JO 7360.1K files G109 as a fixed-wing aircraft, as it does every \
-self-launching glider. CASA's register files every one of its 16 aircraft \
-under G109 as a "Motor-Glider", and TCDS EASA.A.249 confirms it: it gives \
-the G 109 and G 109B the airworthiness category of a self-launching utility \
-motor glider, certified to JAR-22, the airworthiness code for sailplanes and \
-powered sailplanes. Its description of each as a low-wing monoplane is of \
-the configuration, not a classification. Each has one engine (Limbach, \
-Rotax or Grob models are listed as alternatives) and a maximum take-off \
-mass of 825 kg at most (G 109) or 850 kg (G 109B), so light. The Ranger and \
-Vigilant names are the order's alone.
+JO 7360.1K files G109 as a fixed-wing aircraft. CASA's register files \
+every one of its 16 aircraft under G109 as a "Motor-Glider", and TCDS \
+EASA.A.249 confirms it: it gives the G 109 and G 109B the airworthiness \
+category of a self-launching utility motor glider, certified to JAR-22, \
+the airworthiness code for sailplanes and powered sailplanes. Its \
+description of each as a low-wing monoplane is of the configuration, not a \
+classification. Each has one engine (Limbach, Rotax or Grob models are \
+listed as alternatives) and a maximum take-off mass of 825 kg at most (G \
+109) or 850 kg (G 109B), so light. The Ranger and Vigilant names are the \
+order's alone.
 """
 
 [designators.G115]
@@ -1315,11 +1328,12 @@ wake-turbulence-category = "light"
 sources = ["faa-jo-7360-1k"]
 notes = """
 Not cited to CASA's register, which lists 4 of its 23 aircraft under G164 \
-with a turboprop (a Walter M601D, a Pratt & Whitney Canada PT6A and two \
-Honeywell TPE331s). Those are turbine conversions the row does not describe: \
-JO 7360.1K gives the turbine Ag-Cats (Turbo Ag-Cat, Ag-Cat Turbine, Turbo \
-Cat, Super Turbine) a designator of their own, G64T (one turbine), not yet \
-in this table.
+with a turboprop (a Walter-Motorlet NC M601D, a Pratt & Whitney Canada \
+PT6A, and two TPE331s, one entered under Garrett Turbine Engine Co and one \
+under Honeywell International Inc.). Those are turbine aircraft the row \
+does not describe: JO 7360.1K gives the turbine Ag-Cats (Turbo Ag-Cat, \
+Ag-Cat Turbine, Turbo Cat, Super Turbine) a designator of their own, G64T \
+(one turbine), not yet in this table.
 """
 
 [designators.G2CA]
@@ -1397,7 +1411,7 @@ wake-turbulence-category = "light"
 sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 
 [designators.H500]
-models = "Hughes 369, 500 and 530F; McDonnell Douglas, MD Helicopters and Boeing MD-500 (Defender and Nightfox), MD-530F Lifter and MD-530MG; also the military OH-6 Cayuse, AH-6 and MH-6; built also by Kawasaki, Korean Air (also the 520MK Black Tiger), BredaNardi, Agusta (NH-500) and RACA"
+models = "Hughes 369, 500, 500 Defender and 530F (also the military OH-6 Cayuse, AH-6 and MH-6); McDonnell Douglas, MD Helicopters and Boeing MD-500 (Defender and Nightfox), MD-530F Lifter and MD-530MG (Defender and Nightfox); McDonnell Douglas AH-6G and MH-6H; MD Helicopters AH-6I; Kawasaki 369, 500 and OH-6; Korean Air 369, 500, 500 Defender and 520MK Black Tiger; Agusta and BredaNardi NH-500; RACA 500"
 airframe = "helicopter"
 engines = 1
 engine-type = "turboprop"
@@ -1413,7 +1427,7 @@ wake-turbulence-category = "light"
 sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 
 [designators.J3]
-models = "Piper and Cub J-3 Cub (also the military L-4, the NE Cub and the Cub Prospector); American Legend AL-3C Legend Cub; Henderson Little Bear; Saturn-Avia J-3 Cub; Texas Sport TX-3; WagAero Cuby (Acro Trainer, Observer and Sport Trainer)"
+models = "Piper J-3 Cub, L-4 Cub and NE Cub; Cub J-3 Cub and J-3 Prospector; American Legend AL-3C Legend Cub; Henderson Little Bear; Saturn-Avia J-3 Cub; Texas Sport TX-3; WagAero Cuby (Acro Trainer, Observer and Sport Trainer)"
 airframe = "landplane"
 engines = 1
 engine-type = "piston"
@@ -1445,8 +1459,8 @@ wake-turbulence-category = "light"
 sources = ["faa-jo-7360-1k"]
 notes = """
 Not cited to CASA's register, which lists one of its 22 aircraft under \
-LGEZ, a Long-EZ entered as an "EZ Jet", with two TJ100 turbojets: a \
-conversion the row does not describe. JO 7360.1K lists no jet Long-EZ under \
+LGEZ, a Long-EZ entered as an "EZ Jet", with two TJ100 turbojets: an \
+aircraft the row does not describe. JO 7360.1K lists no jet Long-EZ under \
 any designator, so which designator that aircraft should have is not \
 settled here.
 """
@@ -1476,11 +1490,11 @@ wake-turbulence-category = "light"
 sources = ["faa-jo-7360-1k"]
 notes = """
 The piston Lancair IV only. Not cited to CASA's register, which lists 5 of \
-its 21 aircraft under LNC4, all Lancair IV-Ps, with a turboprop (a Walter \
-M601D or a Pratt & Whitney Canada PT6A). Those are turbine aircraft the row \
-does not describe: JO 7360.1K gives the Lancair PropJet 4 and RDD's \
-turboprop LX-7 a designator of their own, LNP4 (one turbine), not yet in \
-this table.
+its 21 aircraft under LNC4, all Lancair IV-Ps, with a turboprop (an M601D, \
+entered under Walter-Motorlet NC or Turbine Power Technologies, Inc., or a \
+Pratt & Whitney Canada PT6A). Those are turbine aircraft the row does not \
+describe: JO 7360.1K gives the Lancair PropJet 4 and RDD's turboprop LX-7 \
+a designator of their own, LNP4 (one turbine), not yet in this table.
 """
 
 [designators.LS4]
@@ -1546,7 +1560,7 @@ wake-turbulence-category = "light"
 sources = ["casa-aircraft-register", "faa-jo-7360-1k"]
 
 [designators.M7]
-models = "Maule M-7-235 and M-7-260 Orion and Super Rocket; MT-7-235 and MT-7-260 Super Rocket; MX-7-160 Sportplane; MX-7-180 (Millenium, Sportplane and Star Rocket); MX-7-235 Star Rocket; MXT-7-160 and MXT-7-180 Comet, Star Craft and Star Rocket"
+models = "Maule M-7-235 and M-7-260 Orion and Super Rocket; MT-7-235 and MT-7-260 Super Rocket; MX-7-160 Sportplane; MX-7-180 (Millenium, Sportplane and Star Rocket); MX-7-235 Star Rocket; MXT-7-160 Comet; MXT-7-180 Comet, Star Craft and Star Rocket"
 airframe = "landplane"
 engines = 1
 engine-type = "piston"
@@ -1790,8 +1804,8 @@ sources = ["faa-jo-7360-1k"]
 notes = """
 The piston PA-46 only. Not cited to CASA's register, which lists one of its \
 18 aircraft under PA46, a PA-46-350P, with a Pratt & Whitney Canada PT6A-35 \
-turboprop: a conversion the row does not describe. JO 7360.1K gives the \
-turboprop PA-46s, among them JetPROP's DLX conversion, a designator of \
+turboprop: an aircraft the row does not describe. JO 7360.1K gives the \
+turboprop PA-46s, among them JetPROP's DLX, a designator of \
 their own, P46T (one turbine), not yet in this table.
 """
 
@@ -1957,19 +1971,19 @@ sources = ["casa-aircraft-register", "easa-A098", "faa-jo-7360-1k"]
 checked-against = ["easa-A098"]
 notes = """
 A self-launching glider (a motor glider). The airframe is not the order's: \
-JO 7360.1K files SF25 as a fixed-wing aircraft, as it does every \
-self-launching glider. CASA's register files every one of its 19 aircraft \
-under SF25 as a "Motor-Glider", and TCDS EASA.A.098 confirms it: it gives \
-the SF 25 A, B, C, D and E the airworthiness category of a powered \
-sailplane, and the SF 25 K the German airworthiness requirements for \
-sailplanes and powered sailplanes (LFSM). Each has one engine (Limbach, \
-Stamo, Sauer, Rotax and other models are listed as alternatives) and a \
-maximum mass of 485 kg to 714 kg, so light. The sheet does not cover the \
-Vickers-Slingsby T-61 Venture, which the order lists under SF25 (three of \
-the register's aircraft are Slingsby T61-Cs), and it does not name the Super Falke, \
-Rotax Falke, Turbo Falke or Superschlepper, or the licence builders other \
-than Sportavia-Pützer. It also covers the SF 28 A Tandem-Falke and the SF \
-36, which have designators of their own (SF28 and SF36).
+JO 7360.1K files SF25 as a fixed-wing aircraft. CASA's register files \
+every one of its 19 aircraft under SF25 as a "Motor-Glider", and TCDS \
+EASA.A.098 confirms it: it gives the SF 25 A, B, C, D and E the \
+airworthiness category of a powered sailplane, and the SF 25 K the German \
+airworthiness requirements for sailplanes and powered sailplanes (LFSM). \
+Each has one engine (Limbach, Stamo, Sauer, Rotax and other models are \
+listed as alternatives) and a maximum mass of 485 kg to 714 kg, so light. \
+The sheet does not cover the Vickers-Slingsby T-61 Venture, which the \
+order lists under SF25 (three of the register's aircraft are Slingsby \
+T61-Cs), and it does not name the Super Falke, Rotax Falke, Turbo Falke or \
+Superschlepper, or the licence builders other than Sportavia-Pützer. It \
+also covers the SF 28 A Tandem-Falke and the SF 36, which have designators \
+of their own (SF28 and SF36).
 """
 
 [designators.SLG2]
@@ -2085,9 +2099,9 @@ wake-turbulence-category = "light"
 sources = ["faa-jo-7360-1k"]
 notes = """
 Not cited to CASA's register, which lists one of its 15 aircraft under \
-T206, a T206H, with a Rolls-Royce M250 turboprop. That is a turbine \
-conversion the row does not describe: JO 7360.1K gives the turbine 206 \
-(Cessna's, and Soloy's Turbine 206) a designator of its own, C06T (one \
+T206, a T206H, with a Rolls Royce Corporation M250 turboprop. That is a \
+turbine aircraft the row does not describe: JO 7360.1K gives the turbine \
+206 (Cessna's, and Soloy's Turbine 206) a designator of its own, C06T (one \
 turbine), not yet in this table.
 """
 
@@ -2167,18 +2181,17 @@ checked-against = ["easa-A301", "easa-A627"]
 notes = """
 A powered glider: the M models are self-launching, and the T models have a \
 sustainer engine that cannot launch them. The airframe is not the order's: \
-JO 7360.1K files VENT as a fixed-wing aircraft, as it does every powered \
-glider. CASA's register files every one of its 20 aircraft under VENT as a \
-"Motor-Glider", and two data sheets confirm it. TCDS EASA.A.301 gives the \
-Ventus bT, cM, cT, 2cM and 2cT the airworthiness category of a powered \
-sailplane, certified to LFSM or JAR-22, the airworthiness codes for \
-sailplanes and powered sailplanes; TCDS EASA.A.627 gives the Ventus-3T and \
-3M the same category under CS-22. Each has one engine, SOLO models among \
-them (the sheets do not call them piston engines in so many words), and a \
-maximum mass of 600 kg at most, so light. Neither sheet covers the \
-Ventus-2cxM or 2cxT. Each sheet also covers electric models (the \
-Ventus-2cFES, and the Ventus-3F and 3E) that the order does not list under \
-VENT.
+JO 7360.1K files VENT as a fixed-wing aircraft. CASA's register files \
+every one of its 20 aircraft under VENT as a "Motor-Glider", and two data \
+sheets confirm it. TCDS EASA.A.301 gives the Ventus bT, cM, cT, 2cM and \
+2cT the airworthiness category of a powered sailplane, certified to LFSM \
+or JAR-22, the airworthiness codes for sailplanes and powered sailplanes; \
+TCDS EASA.A.627 gives the Ventus-3T and 3M the same category under CS-22. \
+Each has one engine, SOLO models among them (the sheets do not call them \
+piston engines in so many words), and a maximum mass of 600 kg at most, so \
+light. Neither sheet covers the Ventus-2cxM or 2cxT. Each sheet also \
+covers electric models (the Ventus-2cFES, and the Ventus-3F and 3E) that \
+the order does not list under VENT.
 """
 
 [designators.Y18T]
@@ -2208,10 +2221,10 @@ one piston engine for the designator.
 # wrong" and say why.
 
 [not-to-be-used.PA28]
-replaced-by = ["P28A", "P28B", "P28R", "P28T", "P28U"]
+replaced-by = ["P28A", "P28B", "P28R", "P28S", "P28T", "P28U"]
 notes = """
 Retired around 1998 and split by model: P28A (fixed gear, fixed-pitch \
 propeller: Cherokee, Warrior, Archer), P28B (fixed gear, variable-pitch \
-propeller), P28R (Arrow, retractable gear), and P28T and P28U (Turbo Arrow \
-variants). Use the one for the aircraft's model.
+propeller), P28R (Arrow, retractable gear), P28S (Turbo Arrow 3), P28T \
+(Arrow 4) and P28U (Turbo Arrow 4). Use the one for the aircraft's model.
 """

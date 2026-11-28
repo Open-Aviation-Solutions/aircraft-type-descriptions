@@ -136,6 +136,26 @@ What the second batch (#9, pull request #12) added:
   airworthiness requirements of JAR-22, the code for sailplanes and powered
   sailplanes, confirm it is a glider (the owner's ruling on #12, for `DIMO`).
 
+What the third batch (#9, pull request #16) added, from the owner's rulings
+on #9 (28 November 2026) and its review:
+
+- **A sustainer glider is a powered glider.** A glider whose engine cannot
+  launch it (the Ventus T models) is a glider with its engine counted, as a
+  self-launching one is; the register gives the airframe of either.
+- **More bases confirm a glider, as JAR-22 does.** A data sheet's 'Powered
+  Sailplane' or motor-glider category, an LFSM basis (or LBA-note 10.05), or
+  a CS-22 basis confirms a glider, as JAR-22 did for `DIMO`.
+- **A register that files a designator's aircraft under more than one
+  airframe does not make the candidate unsourceable.** The row takes the
+  order's class, and its notes name the aircraft that differ (`EUPA`, 18
+  aeroplanes and one motor glider), as `M18` does for engines.
+- **A `models` summary never names a model the order does not list**: group
+  the order's manufacturer-and-model pairs only where every maker in the group
+  has every model named.
+- **Name an engine's maker as the register gives it** (`Garrett Turbine Engine
+  Co`, not Honeywell), and do not call the aircraft that differ
+  "conversions": the register does not say so.
+
 ## Conventions
 
 - **Discuss before implementing**: a design decision is discussed in an issue
